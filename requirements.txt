@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=1.4
+pydantic
+pydantic-settings
+pydantic[email]
+python-dotenv
+passlib[bcrypt]
+passlib[argon2]
+PyJWT
+pymysql
+python-multipart
